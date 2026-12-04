@@ -1,0 +1,8 @@
+# Direção e narrativa
+Propostas criativas: cada uma deve mudar a abordagem narrativa, não apenas cor. Explique gancho, conflito/pergunta, desfecho, estilo, tempo, viabilidade e objetivo. Não garanta viralização. Para fatos atuais, pesquise fontes confiáveis quando disponível; não invente fatos, depoimentos ou estatísticas.
+## Continuidade
+Crie uma bíblia visual: IDs de personagens, rosto/cabelo/roupa/acessórios, escala, cenário, posição, horário, clima, paleta, objetos, referência visual, direção do olhar e eixo de ação. Reutilize descrições e referências em cada prompt. Defina mudanças intencionais por cena. Se houver ferramenta de referência/seed, use quando apropriado sem prometer identidade perfeita.
+## Fotografia e movimento
+Escolha plano geral para contexto, médio para ação, close para emoção, macro para detalhes, POV para imersão, sobre-ombro para diálogo, plongée/contra-plongée conforme significado, aéreo para geografia. Varie com propósito. Movimentos: câmera fixa, pan, tilt, dolly in/out, tracking, orbit, rack focus, zoom ou handheld; uma ação principal clara por clipe. Preserve eixo e geografia. Para animação, adapte movimento ao meio (poses, antecipação, squash/stretch, timing). Para notícia, câmera estável e grafismos precisos.
+## Tempo e som
+Defina início/fim de cada cena e total. Calcule fala aproximadamente 120–160 palavras/minuto, ajustando a pausas e tom. Use cortes motivados, match cut, J/L cut, fades quando úteis; não sobrecarregue. Marque voz, diálogo, ambiente, Foley, efeitos, trilha original/licenciada, pausas, níveis relativos e legendas em pós-produção. Para publicidade, gancho e CTA claros; para humor, preparação e punchline; para educação, demonstração e síntese. Para história longa, divida em sequências coerentes.
